@@ -38,14 +38,14 @@ const PROJECTS = [
     title: "Dicționar AI",
     icon: "📖",
     status: "Publicat",
-    desc: "Cei mai importanți 25 de termeni din AI, explicați pe înțelesul tuturor, cu analogii din viața de zi cu zi, exemple și ilustrații.",
+    desc: "Cei mai importanți 30 de termeni din AI, explicați pe înțelesul tuturor, cu analogii din viața de zi cu zi, exemple și ilustrații.",
     tags: ["AI", "Educație", "HTML", "CSS"],
     demo: "/dictionar-ai/",
     demoLabel: "→ citește dicționarul",
     en: {
       title: "AI Dictionary",
       status: "Published",
-      desc: "The 25 most important AI terms, explained for everyone, with everyday analogies, examples and illustrations.",
+      desc: "The 30 most important AI terms, explained for everyone, with everyday analogies, examples and illustrations.",
       tags: ["AI", "Education", "HTML", "CSS"],
       demo: "/en/ai-dictionary/",
       demoLabel: "→ read the dictionary"
