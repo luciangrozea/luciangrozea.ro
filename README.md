@@ -23,6 +23,7 @@ assets/js/main.js             randarea cardurilor, filtre, meniu mobil
 assets/js/lang.js             comutatorul de limbă RO | EN
 assets/js/dictionar.js        căutare, cuprins, progres pentru dicționar
 assets/img/dictionar/         ilustrațiile dicționarului (RO), iar în en/ versiunile EN
+tools/dictionar/              scriptul care adaugă termeni noi în dicționar (vezi mai jos)
 ```
 
 Când modifici o pagină, modific-o în ambele limbi (ex. `index.html` și `en/index.html`).
@@ -33,6 +34,17 @@ Când modifici o pagină, modific-o în ambele limbi (ex. `index.html` și `en/i
 2. Copiază un bloc `{ ... }`, completează câmpurile (și traducerea din `en: { ... }`) și pune o virgulă între blocuri.
 3. `git add . && git commit -m "Proiect nou: ..." && git push`
 4. În 1–2 minute modificarea apare pe site.
+
+## Cum adaug un termen nou în Dicționarul AI
+
+1. În `tools/dictionar/termeni_noi.py`, adaugă la final un bloc `dict(...)` cu termenul în română și engleză
+   (după modelul celor existente; câmpurile sunt explicate la începutul fișierului).
+2. În `tools/dictionar/ilustratii.py`, desenează-i ilustrația: o funcție nouă, trecută în `BUILDERS`.
+3. Rulează din folderul site-ului: `python -I tools/dictionar/adauga_termeni.py .`
+   Scriptul inserează termenul în ambele pagini, renumerotează termenii, ilustrațiile și cuprinsul
+   și actualizează numărul de termeni. Termenii deja existenți sunt ignorați, deci îl poți rula oricând.
+4. De mână: timpul de citire („~25 min”) din cele două pagini și `projects.js?v=N` din `index.html` și `en/index.html`.
+5. Verifică local, apoi commit și push.
 
 ## Previzualizare locală
 
