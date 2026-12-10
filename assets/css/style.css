@@ -169,7 +169,7 @@ img { max-width: 100%; display: block; }
 .tags li { font-family: var(--mono); font-size: .78rem; padding: 4px 10px; border-radius: 6px; background: #1f1f1f; color: #cfcfcf; border: 1px solid var(--border); }
 
 /* ===== Competențe ===== */
-.skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; }
+.skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
 .skill-group { background: var(--surface); border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: var(--radius); padding: 24px; }
 .skill-group h3 { margin: 0 0 16px; font-size: 1.05rem; }
 
