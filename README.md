@@ -16,7 +16,7 @@ dictionar-ai/index.html       Dicționar AI (RO)
 en/ai-dictionary/index.html   AI Dictionary (EN)
 404.html                      pagina de eroare (bilingvă)
 CNAME                         domeniul propriu pentru GitHub Pages
-assets/css/style.css          stiluri generale (temă negru + portocaliu)
+assets/css/style.css          stiluri generale (temă negru + roșu)
 assets/css/dictionar.css      stiluri pentru dicționar
 assets/js/projects.js         ← lista de proiecte, în ambele limbi (aici adaugi proiecte noi)
 assets/js/main.js             randarea cardurilor, filtre, meniu mobil

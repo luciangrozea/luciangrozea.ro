@@ -1,21 +1,21 @@
 # Ilustrațiile SVG pentru termenii din termeni_noi.py (aceleași culori și stil ca restul dicționarului).
 from html import escape
 
-OR, DARK, BG, MUTED, LIGHT, CARD, SKIN, RUST = "#ff7a1a", "#141414", "#141414", "#9a9a9a", "#ededed", "#1f1f1f", "#ffb36b", "#b34700"
+OR, DARK, BG, MUTED, LIGHT, CARD, SKIN, RUST = "#e5484d", "#141414", "#141414", "#9a9a9a", "#ededed", "#1f1f1f", "#f3b0a6", "#8f1d2c"
 
 HEAD = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img">'
         '<defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#262626"/></pattern>'
-        '<marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ff7a1a"/></marker>'
+        '<marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e5484d"/></marker>'
         '<marker id="ahg" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6b6b6b"/></marker></defs>'
         '<rect width="480" height="320" rx="20" fill="#141414"/><rect width="480" height="320" rx="20" fill="url(#dots)"/>')
 
 
 def robot(x, y, s):
-    return (f'<g transform="translate({x} {y}) scale({s})"><line x1="0" y1="-18" x2="0" y2="0" stroke="#ff7a1a" stroke-width="4"/>'
-            '<circle cx="0" cy="-22" r="7" fill="#ff7a1a"/><rect x="-42" y="0" width="84" height="68" rx="16" fill="#ff7a1a"/>'
+    return (f'<g transform="translate({x} {y}) scale({s})"><line x1="0" y1="-18" x2="0" y2="0" stroke="#e5484d" stroke-width="4"/>'
+            '<circle cx="0" cy="-22" r="7" fill="#e5484d"/><rect x="-42" y="0" width="84" height="68" rx="16" fill="#e5484d"/>'
             '<circle cx="-18" cy="32" r="9" fill="#141414"/><circle cx="18" cy="32" r="9" fill="#141414"/>'
-            '<rect x="-18" y="50" width="36" height="6" rx="3" fill="#141414"/><rect x="-52" y="80" width="104" height="70" rx="22" fill="#b34700"/>'
-            '<circle cx="0" cy="115" r="10" fill="#ffb36b"/></g>')
+            '<rect x="-18" y="50" width="36" height="6" rx="3" fill="#141414"/><rect x="-52" y="80" width="104" height="70" rx="22" fill="#8f1d2c"/>'
+            '<circle cx="0" cy="115" r="10" fill="#f3b0a6"/></g>')
 
 
 def text(x, y, t, size=13, fill=LIGHT, bold=False, anchor="middle"):
@@ -40,7 +40,7 @@ def tool_circle(cx, cy, kind, r=28):
                 f'<path d="M{cx-14} {cy-8} L{cx} {cy+3} L{cx+14} {cy-8}" stroke="#ededed" stroke-width="2.5" fill="none"/>')
     elif kind == "calendar":
         out += (f'<rect x="{cx-13}" y="{cy-12}" width="26" height="24" rx="3" fill="none" stroke="#ededed" stroke-width="2.5"/>'
-                f'<rect x="{cx-13}" y="{cy-12}" width="26" height="7" fill="#ff7a1a"/>')
+                f'<rect x="{cx-13}" y="{cy-12}" width="26" height="7" fill="#e5484d"/>')
     elif kind == "file":
         out += (f'<path d="M{cx-11} {cy-14} H{cx+5} L{cx+13} {cy-6} V{cy+14} H{cx-11}Z" fill="none" stroke="#ededed" stroke-width="2.5" stroke-linejoin="round"/>'
                 f'<path d="M{cx+5} {cy-14} V{cy-6} H{cx+13}" fill="none" stroke="#ededed" stroke-width="2"/>')
